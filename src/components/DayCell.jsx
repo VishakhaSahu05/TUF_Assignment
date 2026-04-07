@@ -11,7 +11,7 @@ export default function DayCell({ date, today, rangeStart, rangeEnd, onClick }) 
 
   let cellClass =
     'w-full aspect-square flex items-center justify-center text-sm cursor-pointer transition-all select-none '
-
+  //Main logic
   if (isStart || isEnd) {
     cellClass += 'bg-sky-600 text-white font-bold rounded-full shadow-md'
   } else if (isInRange) {
