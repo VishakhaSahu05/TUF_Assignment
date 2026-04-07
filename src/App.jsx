@@ -4,6 +4,7 @@ import Calendar from './components/Calendar'
 import NotesPanel from './components/NotesPanel'
 import RangeInfo from './components/RangeInfo'
 
+// main application layout and state handling
 export default function App() {
   const [currentDate, setCurrentDate] = useState(new Date())
   const [rangeStart, setRangeStart] = useState(null)
