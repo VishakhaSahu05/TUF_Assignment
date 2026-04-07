@@ -1,5 +1,6 @@
 import DayCell from './DayCell'
 
+// handles calendar rendering and navigation
 const WEEKDAYS = ['MON', 'TUE', 'WED', 'THU', 'FRI', 'SAT', 'SUN']
 
 export default function Calendar({ currentDate, setCurrentDate, rangeStart, rangeEnd, onDateClick }) {
